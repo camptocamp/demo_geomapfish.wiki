@@ -13,4 +13,4 @@ SITN
 * Installed in the folder /var/www/mapfish-geoportal/private/sitn_c2cgeoportal/
 * Use buildout file: buildout_demo.cfg
 * Source code: https://github.com/camptocamp/sitn_c2cgeoportal/ (branch master)
-* URL: http://mapfish-geoportal.demo-camptocamp.com/sitn
+* URL: http://mapfish-geoportal.demo-camptocamp.com/sitn/

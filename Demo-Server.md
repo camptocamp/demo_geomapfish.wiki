@@ -14,3 +14,4 @@ SITN
 * Use buildout file: buildout_demo.cfg
 * Source code: https://github.com/camptocamp/sitn_c2cgeoportal/ (branch master)
 * URL: http://mapfish-geoportal.demo-camptocamp.com/sitn/
+* Permalien pour altimetrie: http://mapfish-geoportal.demo-camptocamp.com/sitn/theme/main?map_x=564312.47720358&map_y=218765.97720358&map_zoom=9

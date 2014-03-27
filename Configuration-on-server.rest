@@ -1,6 +1,7 @@
 in `config.yaml.in`:
 
 .. code::
+
     qgis_plugin:
         project_file: ${buildout:directory}/qgisserver.qgs
         package_name: demo

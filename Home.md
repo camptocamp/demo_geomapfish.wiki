@@ -1,5 +1,10 @@
-ssh: mapfish-geoportal-demo.gis.internal
+ssh:
+* test: gmf-test.infra.internal
+* demo: geomapfish-demo-tmp.infra.internal
 
+http:
+* test: https://geomapfish-demo.camptocamp.net/<version>
+* demo: https://geomapfish-demo.camptocamp.net/<version>
 
 Demo users:
 * demo/demo

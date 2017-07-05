@@ -3,7 +3,7 @@ ssh:
 * demo: geomapfish-demo-tmp.infra.internal
 
 http:
-* test: https://geomapfish-demo.camptocamp.net/<version>
+* test: https://testgmf.sig.cloud.camptocamp.net/<version>
 * demo: https://geomapfish-demo.camptocamp.net/<version>
 
 Demo users:

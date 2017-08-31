@@ -4,9 +4,9 @@ ssh:
 
 http:
 * test: https://testgmf.sig.cloud.camptocamp.net/<version>
- * 2.2 https://testgmf.sig.cloud.camptocamp.net/2.2/
+  * 2.2 https://testgmf.sig.cloud.camptocamp.net/2.2/
 * demo: https://geomapfish-demo.camptocamp.net/<version>
- * 2.2 https://geomapfish-demo.camptocamp.net/2.2/theme/Demo
+  * 2.2 https://geomapfish-demo.camptocamp.net/2.2/theme/Demo
 
 Demo users:
 * demo/demo

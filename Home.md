@@ -1,6 +1,6 @@
 ssh:
 * test: gmf-test.infra.internal
-* demo: geomapfish-demo-tmp.infra.internal
+* demo: ~~geomapfish-demo-tmp.infra.internal~~ geomapfish-demo.camptocamp.net
 
 http:
 * test: https://testgmf.sig.cloud.camptocamp.net/<version>

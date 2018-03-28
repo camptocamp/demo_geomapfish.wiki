@@ -1,12 +1,15 @@
 ssh:
-* test: gmf-test.infra.internal
-* demo: ~~geomapfish-demo-tmp.infra.internal~~ geomapfish-demo.camptocamp.net
+* test 2.2: gmf-test.infra.internal
+* demo 2.2: geomapfish-demo.camptocamp.net
+* demo 2.3: geomapfish-demo.camptocamp.com
 
 http:
-* test: https://testgmf.sig.cloud.camptocamp.net/<version>
+* test 2.2: https://testgmf.sig.cloud.camptocamp.net/<version>
   * 2.2 https://testgmf.sig.cloud.camptocamp.net/2.2/
-* demo: https://geomapfish-demo.camptocamp.net/<version>
+* demo 2.2: https://geomapfish-demo.camptocamp.net/<version>
   * 2.2 https://geomapfish-demo.camptocamp.net/2.2/theme/Demo
+* demo 2.3: https://geomapfish-demo.camptocamp.com/<version>
+  * 2.3 https://geomapfish-demo.camptocamp.com/2.3
 
 Demo users:
 * demo/demo

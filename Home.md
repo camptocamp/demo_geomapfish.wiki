@@ -2,30 +2,15 @@
 
 ## Infrastructure
 
-### Test (1.6, 2.2)
-* SSH: gmf-test.infra.internal
-
-### Demo (1.6, 2.2)
-* SSH: geomapfish-demo.camptocamp.net
-* 1.6: https://geomapfish-demo.camptocamp.net/1.6
-* 2.2: https://geomapfish-demo.camptocamp.net/2.2
-
 ### Demo 2.3
 * SSH: geomapfish-demo.camptocamp.com
 * Docker: https://geomapfish-demo.camptocamp.com/2.3-docker
 * Non Docker: https://geomapfish-demo.camptocamp.com/2.3
 
 ### Demo 2.4
-* SSH: geomapfish-demo-dc.camptocamp.com
-* Web: https://geomapfish-demo-dc.camptocamp.com/2.4
+* OpenShift: https://openshift-ch-3.camptocamp.com
 
-## GeoMapFish Admin
-
-### Admin
-* Login: admin
-* Pass: c2c
-
-### Demo
+### Demo Login
 * Login: demo
 * Pass: demo
 
@@ -38,7 +23,6 @@ Shows a restriction area for Administration/firestations in the region of Bern
 Shows a restriction area for Administration/firestations in the northwest of Switzerland
 * Login: demonorthwest
 * Pass: demo
-
 
 ## Monitoring
 

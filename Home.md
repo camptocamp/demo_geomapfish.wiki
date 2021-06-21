@@ -7,7 +7,7 @@
 
 ### Demo Login
 * Login: demo
-* Pass: demo
+* Pass: democ2c
 
 ### Bern
 Shows a restriction area for Administration/firestations in the region of Bern
